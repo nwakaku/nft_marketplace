@@ -3,7 +3,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "codegen": "graph codegen",
-    "build": "graph build",
+    "build": "node init && graph build",
     "deploy": "graph deploy --node https://api.thegraph.com/deploy/ nwakaku/nft-marketplace-1",
     "create-local": "graph create --node http://localhost:8020/ nwakaku/nft-marketplace-1",
     "remove-local": "graph remove --node http://localhost:8020/ nwakaku/nft-marketplace-1",
@@ -14,5 +14,7 @@
     "@graphprotocol/graph-cli": "0.37.1",
     "@graphprotocol/graph-ts": "0.28.1"
   },
-  "devDependencies": { "matchstick-as": "0.5.0" }
+  "devDependencies": {
+    "matchstick-as": "0.5.0"
+  }
 }
